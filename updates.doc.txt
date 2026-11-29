@@ -19,3 +19,8 @@ nendatyeu: bản 1.3 (2026-11-29), 66.2 MB
   SHA-256: 765f75175f61d3726dc5825bf554b3366d7a4d95c8981864f03fbd8dcf7d2469
   tải từ: https://drive.usercontent.google.com/download?id=1YasIi1-zC9FYabANhzFoKWrqkClLi0Hg&export=download&confirm=t
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
+
+thuyvan: bản 1.1 (2026-11-29), 71.7 MB
+  SHA-256: 57fe7501781dc8cc21371544547b76f27691bdf550c881b859d92745ead42306
+  tải từ: https://drive.usercontent.google.com/download?id=1ErpiGdwusl8g5aEvu1PzwSmqkctBHh0K&export=download&confirm=t
+  ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.

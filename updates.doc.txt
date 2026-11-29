@@ -15,7 +15,7 @@ tl: bản 1.3.8 (2026-11-29), 65.9 MB
   tải từ: https://drive.usercontent.google.com/download?id=1Xmv-9BlRiS7A58WW4jrQOGwIACgdmctX&export=download&confirm=t
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
-nendatyeu: bản 1.2 (2026-11-22), 66.2 MB
-  SHA-256: 9bfa6b2ef425954e1e04a870d2284916f9c3af5580b93dddd17f6d42f9a9d7f9
-  tải từ: https://drive.usercontent.google.com/download?id=1ehBz4_CrnSx_DgP_edRGW0dimzKV2U2A&export=download&confirm=t
-  ghi chú: thêm ô chọn tiêu chuẩn tính trụ và vải đầu trụ ở phương án trụ đất xi măng: như bản 1.1 - trụ theo Phụ lục E TCVN 9906:2014 (phân bố ứng suất do vòm, không vải hoặc có vải gia cường), hoặc theo BS 8006-1:2010+A1:2016 mục 8.3.3 (SRR theo Phụ lục E TCVN 9906, lực kéo vải WT, Trp, Tds, Tr, TD, TCS với hệ số riêng phần, độ võng đầu trụ ≤ 300 mm). Lún và ổn định vẫn tính theo TCCS 41 như trước; phương án chọn cách tính cũ không đổi kết quả. Có bảng yêu cầu vật liệu vải đầu trụ và bảng thông số đất trong khối gia cố khi chọn BS 8006.
+nendatyeu: bản 1.3 (2026-11-29), 66.2 MB
+  SHA-256: 765f75175f61d3726dc5825bf554b3366d7a4d95c8981864f03fbd8dcf7d2469
+  tải từ: https://drive.usercontent.google.com/download?id=1YasIi1-zC9FYabANhzFoKWrqkClLi0Hg&export=download&confirm=t
+  ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.

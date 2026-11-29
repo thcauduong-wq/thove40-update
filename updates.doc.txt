@@ -1,9 +1,9 @@
-File thông tin cập nhật (đã ký) - tạo ngày 2026-11-28
+File thông tin cập nhật (đã ký) - tạo ngày 2026-11-29
 
-tlt: bản 1.6 (2026-11-22), 67.1 MB
-  SHA-256: fb4b1969e5ab0c55c26e4d9d897737e00805bfa0e670763130a849963fcf688b
-  tải từ: https://drive.usercontent.google.com/download?id=1fb1A_lB0OqEnt3mFiUz4d4Y7u-P0oIpp&export=download&confirm=t
-  ghi chú: Số liệu mẫu: bộ số liệu mặc định (nút Số liệu mặc định) nay qua hết các hạng mục kiểm toán. | Lún, chênh lún, chuyển vị ngang đỉnh tường (mục 3.6): khi chọn Không xét, nay có thêm dòng cảnh báo lúc xuất Excel/PDF; sửa lỗi công trình lập từ bản cũ mở lại có thể bị hiểu nhầm là "Xét" dù đã lưu "Không xét" - nay nhận đúng theo lựa chọn đã lưu.
+tlt: bản 1.7 (2026-11-29), 67.1 MB
+  SHA-256: e277526e32c4f91048c658085a75a89e71973586c5e6cbfadfa7e8f938d7410b
+  tải từ: https://drive.usercontent.google.com/download?id=1omFk-B5wD47Hzk39wld1qexPn4OtP1yu&export=download&confirm=t
+  ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
 cong: bản 1.7 (2026-11-28), 67.6 MB
   SHA-256: 426153f8895510695deb690849f264d1774e2b23bb5504efea70e7c2457dab09

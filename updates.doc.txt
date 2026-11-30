@@ -1,4 +1,4 @@
-File thông tin cập nhật (đã ký) - tạo ngày 2026-11-29
+File thông tin cập nhật (đã ký) - tạo ngày 2026-11-30
 
 tlt: bản 1.7 (2026-11-29), 67.1 MB
   SHA-256: e277526e32c4f91048c658085a75a89e71973586c5e6cbfadfa7e8f938d7410b
@@ -20,7 +20,7 @@ nendatyeu: bản 1.3 (2026-11-29), 66.2 MB
   tải từ: https://drive.usercontent.google.com/download?id=1YasIi1-zC9FYabANhzFoKWrqkClLi0Hg&export=download&confirm=t
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
-thuyvan: bản 1.1 (2026-11-29), 71.7 MB
-  SHA-256: 57fe7501781dc8cc21371544547b76f27691bdf550c881b859d92745ead42306
-  tải từ: https://drive.usercontent.google.com/download?id=1ErpiGdwusl8g5aEvu1PzwSmqkctBHh0K&export=download&confirm=t
-  ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
+thuyvan: bản 1.2 (2026-11-30), 71.7 MB
+  SHA-256: 1f627bc890a9d58c660e09acd6a36d29e0ce040b026ee3864ea32fdafe0d6f70
+  tải từ: https://drive.usercontent.google.com/download?id=1_Wu84MAEfA43izNKRQO0m2cPLyZV544V&export=download&confirm=t
+  ghi chú: Xuất DXF (lưu vực, suối) ở cả hai loại bảng tính nay ghi theo hệ tọa độ VN-2000 (kèm kinh tuyến trục); bản Thủy văn cống xuất kèm vị trí các cống. Nhãn trên các hình vẽ (lưu vực, mặt cắt, xói…) đo đúng bề rộng từng chữ, tự tránh chồng lên nhau và không còn tràn ra ngoài khung hình. Mục Số liệu mưa thêm hình vẽ đường tần suất lượng mưa, so sánh số liệu thực đo với đường lý luận (Pearson III hoặc Kritski-Menkel) để kiểm tra mức phù hợp của X̄, Cv, Cs đã chọn. Không đổi cách tính lưu lượng, mực nước, khẩu độ, xói đã có; mọi công trình đã lập mở lại kết quả không đổi.

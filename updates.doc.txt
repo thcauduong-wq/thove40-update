@@ -24,3 +24,8 @@ thuyvan: bản 1.4 (2026-11-30), 249.6 MB
   SHA-256: a6dd9ff21c0b168953b4a4c29bd17c3ac23cb4b2bd62263549735ce219ca9d15
   tải từ: https://drive.usercontent.google.com/download?id=11wV3t1ijbLatKLz0L2R1JIYW6GMC7qiy&export=download&confirm=t
   ghi chú: Mục Mô hình số độ cao (DEM) (thủy văn cầu và thủy văn cống) nay có thêm lựa chọn Có sẵn: SRTM GL1, lưới 30 m, chọn sẵn mặc định - phần mềm tự nạp đúng mảnh DEM theo vị trí công trình khi Khoanh lưu vực, phủ 34 tỉnh, thành phố theo địa giới từ 01/7/2025, không cần tìm và tải file GeoTIFF, chạy ngoại tuyến như các chức năng khác. Mục Tự nạp (chọn file GeoTIFF riêng) vẫn dùng được như trước cho vùng cần bản đồ độ cao khác hoặc chi tiết hơn. Không đổi cách khoanh lưu vực, cách tính lưu lượng, mực nước, khẩu độ, xói đã có; công trình đã lập theo DEM tự nạp mở lại kết quả không đổi.
+
+cau3d: bản 1.1 (2026-11-30), 67.8 MB
+  SHA-256: d24ddd559a177ebcdcfbd10ca795fe59f557aa520014840bd51d047c0a22c122
+  tải từ: https://drive.usercontent.google.com/download?id=11V4oehNuy1ZfMtcVyYIw1iR-VtDTljyC&export=download&confirm=t
+  ghi chú: Dựng 3D mố cầu, trụ đặc, dầm cầu, cọc khoan nhồi, đà giáo mố, đà giáo trụ từ bản vẽ .dwg hoặc số liệu nhập tay (mố, trụ); xem, xoay, cắt lát mô hình, bật tắt từng nhóm cốt thép. | Tab Dự án (mới): lắp các cấu kiện đã dựng thành một cây cầu hoàn chỉnh, lưu/khôi phục trạng thái, xuất bản vẽ trình bày (PDF/PNG khổ A3), IFC (toạ độ VN-2000, dùng cho BIM) và .glb cho phần mềm đường (nạp lại được mô hình tuyến). | Đối chiếu khối lượng bê tông, ván khuôn, cốt thép của mô hình với bảng thống kê trong bản vẽ ở mọi cấu kiện; mô-đun đà giáo có bảng tính kiểm tra theo các hệ số, tiêu chuẩn nêu trong bảng tính.

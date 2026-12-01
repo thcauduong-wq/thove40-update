@@ -1,31 +1,31 @@
-File thông tin cập nhật (đã ký) - tạo ngày 2026-11-30
+File thông tin cập nhật (đã ký) - tạo ngày 2026-12-01
 
 tlt: bản 1.7 (2026-11-29), 67.1 MB
   SHA-256: e277526e32c4f91048c658085a75a89e71973586c5e6cbfadfa7e8f938d7410b
-  tải từ: https://drive.usercontent.google.com/download?id=1omFk-B5wD47Hzk39wld1qexPn4OtP1yu&export=download&confirm=t
+  tải từ: https://drive.google.com/file/d/1o2I7hGu8CfnHkQ68MlLlxocJdkbgATxS/view
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
 cong: bản 1.8 (2026-11-29), 67.6 MB
   SHA-256: 8dde21b7508adf1a8b21bb891ae882563ad6a1e4b6ef92457f68e81c6246e77d
-  tải từ: https://drive.usercontent.google.com/download?id=1KaletL79cPqv_JgAO2UJUKCuVfgqbFfA&export=download&confirm=t
+  tải từ: https://drive.google.com/file/d/1wQv9b_I4O4e5pRchIQLBlKXoPPM2JlEP/view
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
 tl: bản 1.3.8 (2026-11-29), 65.9 MB
   SHA-256: 9a83d132477058e465ec90afb1214f2bf7dc4c717d69543ddf38d1d58107e3e8
-  tải từ: https://drive.usercontent.google.com/download?id=1Xmv-9BlRiS7A58WW4jrQOGwIACgdmctX&export=download&confirm=t
+  tải từ: https://drive.google.com/file/d/1QMDspLAiaXyNZbHQ5DwuA9MS3rvKpmIt/view
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
 nendatyeu: bản 1.3 (2026-11-29), 66.2 MB
   SHA-256: 765f75175f61d3726dc5825bf554b3366d7a4d95c8981864f03fbd8dcf7d2469
-  tải từ: https://drive.usercontent.google.com/download?id=1YasIi1-zC9FYabANhzFoKWrqkClLi0Hg&export=download&confirm=t
+  tải từ: https://drive.google.com/file/d/1V6p2iiY-6R7uHvn1Ok3di5EV-8oWWxrM/view
   ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
 
 thuyvan: bản 1.4 (2026-11-30), 249.6 MB
   SHA-256: a6dd9ff21c0b168953b4a4c29bd17c3ac23cb4b2bd62263549735ce219ca9d15
-  tải từ: https://drive.usercontent.google.com/download?id=11wV3t1ijbLatKLz0L2R1JIYW6GMC7qiy&export=download&confirm=t
+  tải từ: https://drive.google.com/file/d/1Kkae2pVPAMa14lvbsEy5eI7bPigZ2Bde/view
   ghi chú: Mục Mô hình số độ cao (DEM) (thủy văn cầu và thủy văn cống) nay có thêm lựa chọn Có sẵn: SRTM GL1, lưới 30 m, chọn sẵn mặc định - phần mềm tự nạp đúng mảnh DEM theo vị trí công trình khi Khoanh lưu vực, phủ 34 tỉnh, thành phố theo địa giới từ 01/7/2025, không cần tìm và tải file GeoTIFF, chạy ngoại tuyến như các chức năng khác. Mục Tự nạp (chọn file GeoTIFF riêng) vẫn dùng được như trước cho vùng cần bản đồ độ cao khác hoặc chi tiết hơn. Không đổi cách khoanh lưu vực, cách tính lưu lượng, mực nước, khẩu độ, xói đã có; công trình đã lập theo DEM tự nạp mở lại kết quả không đổi.
 
 cau3d: bản 1.1 (2026-11-30), 67.8 MB
   SHA-256: d24ddd559a177ebcdcfbd10ca795fe59f557aa520014840bd51d047c0a22c122
-  tải từ: https://drive.usercontent.google.com/download?id=11V4oehNuy1ZfMtcVyYIw1iR-VtDTljyC&export=download&confirm=t
+  tải từ: https://drive.google.com/file/d/1CBpUPxLPyaT9Fbx0CuDze-EuQ_rkbwLu/view
   ghi chú: Dựng 3D mố cầu, trụ đặc, dầm cầu, cọc khoan nhồi, đà giáo mố, đà giáo trụ từ bản vẽ .dwg hoặc số liệu nhập tay (mố, trụ); xem, xoay, cắt lát mô hình, bật tắt từng nhóm cốt thép. | Tab Dự án (mới): lắp các cấu kiện đã dựng thành một cây cầu hoàn chỉnh, lưu/khôi phục trạng thái, xuất bản vẽ trình bày (PDF/PNG khổ A3), IFC (toạ độ VN-2000, dùng cho BIM) và .glb cho phần mềm đường (nạp lại được mô hình tuyến). | Đối chiếu khối lượng bê tông, ván khuôn, cốt thép của mô hình với bảng thống kê trong bản vẽ ở mọi cấu kiện; mô-đun đà giáo có bảng tính kiểm tra theo các hệ số, tiêu chuẩn nêu trong bảng tính.

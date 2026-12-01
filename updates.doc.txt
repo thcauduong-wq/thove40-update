@@ -1,9 +1,9 @@
 File thông tin cập nhật (đã ký) - tạo ngày 2026-12-01
 
-tlt: bản 1.7 (2026-11-29), 67.1 MB
-  SHA-256: e277526e32c4f91048c658085a75a89e71973586c5e6cbfadfa7e8f938d7410b
-  tải từ: https://drive.google.com/file/d/1o2I7hGu8CfnHkQ68MlLlxocJdkbgATxS/view
-  ghi chú: ở hộp Kích hoạt bản quyền, mục Hoặc dùng mã ổ USB / ổ cứng di động cho chọn một ổ USB hoặc ổ cứng di động đang cắm vào máy, lấy mã riêng của ổ đó gửi xin key thay cho mã máy. Mã kích hoạt cấp theo mã ổ đĩa dùng được trên máy bất kỳ, miễn cắm đúng ổ đó vào - không giới hạn 1 máy như mã máy, tiện cho kỹ sư hay đổi máy tính, không cần xin cấp lại mỗi lần đổi máy. Cách kích hoạt bằng mã máy vẫn dùng bình thường như trước, không bắt buộc đổi; không đổi cách tính của phần mềm.
+tlt: bản 1.8 (2026-12-01), 67.5 MB
+  SHA-256: 48aae203f4c5ca211dd8d5fc7dd7590a4bcd4e558508e13af61b0641ab23f614
+  tải từ: https://drive.google.com/file/d/1ugf5fasdUrHYxXa-mdOOXjcrvjJqrGX2/view
+  ghi chú: Thân tường thêm 2 cách khai báo mới (mục 2, ô Cách khai báo thân tường): Thân giật cấp phía lưng (nhập chiều cao và bề rộng từng bậc ở phía lưng tường, phần mềm tự tính chiều cao tường H và bề rộng chân tường bc) và Thân nhiều bậc tổng quát (khai báo riêng từng bậc: độ nghiêng mặt trước, mặt sau và độ giật mỗi bậc), ngoài 2 cách đã có từ trước (mặt phẳng nghiêng đều, hoặc nhập thẳng bề rộng chân tường). Có hình minh họa cập nhật theo số liệu đang nhập, nút thêm/bớt bậc. Khi chọn Thân giật cấp phía lưng, bảng tính thêm kiểm tra cường độ vật liệu khối xây của thân tường theo TCVN 5573:2025 (trước đây chỉ kiểm tra khi thân tường là bê tông không cốt thép). | Móng có cạnh mép nghiêng (mục 2): thêm hai ô độ nghiêng cạnh mép trước móng (1:m1) và mép sau móng (1:m2), cho khai báo móng có mép trước hoặc mép sau xiên (không vuông góc với đáy móng); để 0 là móng như các bản trước (mép vuông góc với đáy móng). | Hoạt tải giảm, xe đường giao thông nông thôn (mục 3): ô hoạt tải xe thêm các lựa chọn 0,65HL-93, 0,5HL-93 (đường cấp IV và thấp hơn, theo TCVN 11823-3, Điều 6.1.2.2, 6.1.2.3) và xe đường GTNT cấp A, cấp B và C (theo TCVN 10380:2014, Điều 4.8, Bảng 3) - trước đây chỉ tính được xe HL-93 đầy đủ. | Tìm kích thước đạt (cuối tab 2, khi có hạng mục Không đạt): nút Tìm kích thước đạt dò các kích thước thân tường, móng thỏa đồng thời các hạng mục kiểm toán đang Không đạt, gợi ý kích thước đạt để tham khảo; chỉ hiện trên màn hình, không tự sửa số liệu công trình, không in ra Excel/PDF.
 
 cong: bản 1.8 (2026-11-29), 67.6 MB
   SHA-256: 8dde21b7508adf1a8b21bb891ae882563ad6a1e4b6ef92457f68e81c6246e77d

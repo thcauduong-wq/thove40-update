@@ -1,14 +1,14 @@
-File thông tin cập nhật (đã ký) - tạo ngày 2026-12-06
+File thông tin cập nhật (đã ký) - tạo ngày 2026-12-07
 
 tlt: bản 1.8 (2026-12-01), 67.5 MB
   SHA-256: 48aae203f4c5ca211dd8d5fc7dd7590a4bcd4e558508e13af61b0641ab23f614
   tải từ: https://drive.google.com/file/d/1ugf5fasdUrHYxXa-mdOOXjcrvjJqrGX2/view
   ghi chú: Thân tường thêm 2 cách khai báo mới (mục 2, ô Cách khai báo thân tường): Thân giật cấp phía lưng (nhập chiều cao và bề rộng từng bậc ở phía lưng tường, phần mềm tự tính chiều cao tường H và bề rộng chân tường bc) và Thân nhiều bậc tổng quát (khai báo riêng từng bậc: độ nghiêng mặt trước, mặt sau và độ giật mỗi bậc), ngoài 2 cách đã có từ trước (mặt phẳng nghiêng đều, hoặc nhập thẳng bề rộng chân tường). Có hình minh họa cập nhật theo số liệu đang nhập, nút thêm/bớt bậc. Khi chọn Thân giật cấp phía lưng, bảng tính thêm kiểm tra cường độ vật liệu khối xây của thân tường theo TCVN 5573:2025 (trước đây chỉ kiểm tra khi thân tường là bê tông không cốt thép). | Móng có cạnh mép nghiêng (mục 2): thêm hai ô độ nghiêng cạnh mép trước móng (1:m1) và mép sau móng (1:m2), cho khai báo móng có mép trước hoặc mép sau xiên (không vuông góc với đáy móng); để 0 là móng như các bản trước (mép vuông góc với đáy móng). | Hoạt tải giảm, xe đường giao thông nông thôn (mục 3): ô hoạt tải xe thêm các lựa chọn 0,65HL-93, 0,5HL-93 (đường cấp IV và thấp hơn, theo TCVN 11823-3, Điều 6.1.2.2, 6.1.2.3) và xe đường GTNT cấp A, cấp B và C (theo TCVN 10380:2014, Điều 4.8, Bảng 3) - trước đây chỉ tính được xe HL-93 đầy đủ. | Tìm kích thước đạt (cuối tab 2, khi có hạng mục Không đạt): nút Tìm kích thước đạt dò các kích thước thân tường, móng thỏa đồng thời các hạng mục kiểm toán đang Không đạt, gợi ý kích thước đạt để tham khảo; chỉ hiện trên màn hình, không tự sửa số liệu công trình, không in ra Excel/PDF.
 
-cong: bản 1.9 (2026-12-06), 67.6 MB
-  SHA-256: c8f2469c2cb5a2b4b4133568fae3dd43a1d1e75c750aa69876d64f06c6688d85
-  tải từ: https://drive.google.com/file/d/1WDtgxYAQ4Iwzi1WQTN2S0KDa-C6m8ceR/view
-  ghi chú: Thép uốn xiên A4: Có bố trí (mặc định, như trước) hoặc Không bố trí - khi đó thép bản A3 (giữa nhịp), A5 (trên gối) chạy thẳng suốt bản với bước riêng (không gộp so le với A4 như trước). | Đường kính, bước của các thanh cấu tạo A6 (thép vút), A7' (thép dọc tai cống), A8 (giằng), A9 (thép tai cống), A10 (chốt neo bản chuyển tiếp), A12 (thép chân tường biên): để Tự động (mặc định, như trước) hoặc tự chọn đường kính Φ10 ÷ Φ32 và bước. Khi bảng tính có bố trí cốt đai (mục 6.2), bước giằng A8 tự kiểm theo đúng bước và số nhánh cốt đai yêu cầu; lựa chọn không đủ sẽ bị khoá bớt hoặc báo "chưa đủ cốt đai mục 6.2".
+cong: bản 1.10 (2026-12-07), 67.6 MB
+  SHA-256: bc96283fcc580c3484b11d1c1741f70c3242f7676c64eab07791f4e895fe3300
+  tải từ: https://drive.google.com/file/d/1wdU8uHzNMBRlJqGiytkMijVu6lA4fAKx/view
+  ghi chú: Xét (mặc định, như trước): chiều dày bản h phải ≥ max(L/20 ; 300 mm) như bảng tính đã kiểm từ trước, không đạt thì ghi Không đạt. | Không xét (kỹ sư thiết kế quyết định): bỏ qua riêng điều kiện chiều dày tối thiểu này (các điều kiện khác của Điều E.3.3 - độ dốc dọc, cốt thép hai lớp - vẫn xét như cũ); nếu bản giảm tải thuộc diện bắt buộc bố trí theo Điều E.3.2.1.2 (đường cao tốc, hoặc đường cấp I÷IV mà chiều dày đất đắp Hđ ≤ 1,0 m) mà vẫn chọn Không xét, phần mềm hiện cảnh báo rõ ngay trên màn hình (không in ra bảng tính) để kỹ sư cân nhắc; kết luận cấu tạo không bị ép thành Không đạt.
 
 tl: bản 1.3.8 (2026-11-29), 65.9 MB
   SHA-256: 9a83d132477058e465ec90afb1214f2bf7dc4c717d69543ddf38d1d58107e3e8

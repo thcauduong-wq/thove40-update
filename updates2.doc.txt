@@ -27,10 +27,10 @@ thuyvan: bản 1.6 (2026-12-04), 249.7 MB
 
 cau3d: bản 1.2 (2026-12-14), 132.7 MB
   SHA-256: 34e098d8ac9096e360890a5eb36897625ae4910d00ddfbb1f3386964cab7defc
-  tải từ: https://drive.google.com/file/d/1enpDlabYq1fpMa8PiUUbWICIeGHs0oAc/view
+  tải từ: https://drive.google.com/file/d/1SlwAc6esMwDd_XUTOZcYtd4-IrykkS-1/view
   ghi chú: Giao diện mới làm việc theo 4 khâu trên thanh trên cùng: Nạp hồ sơ → Mô hình → Kiểm tra → Xuất (nút ⋯ cho chuyển về giao diện cũ khi cần). | Tạo cầu từ hồ sơ: chọn thư mục bản vẽ cầu (DWG, DXF), phần mềm tự đọc và dựng mô hình 3D cả cầu - mố, trụ, cọc, dầm, bản mặt cầu, cốt thép và địa chất; khâu Kiểm tra liệt kê các mục cần sửa để soát mô hình đến khi đạt. | Thư viện cầu: mở các cầu đã dựng sẵn để xem và làm quen; tìm nhanh (Ctrl + K), hoàn tác / làm lại (Ctrl + Z / Ctrl + Y), giao diện sáng hoặc tối. | Xuất: bộ tờ trình bày A3, mô hình IFC, tệp .glb, bảng thép Excel và video thi công.
 
 kcc: bản 1.2 (2026-12-14), 115.8 MB
   SHA-256: 22adc1934f2537e613df65facfaa490366a62e0ee0ca5680aae212ec2de2c452
-  tải từ: https://drive.google.com/file/d/14jBQ6p7yWKbUWCO_LuiBAzE9oEEFxqSR/view
+  tải từ: https://drive.google.com/file/d/1qWUNvWx68QnGKqkJ-DeP8r1dOrutVwj_/view
   ghi chú: Thêm bảng tính Kết cấu cống bản (mới): cống bản mố nhẹ 1 đến 12 nhịp; kết cấu nhịp dạng dầm bản lắp ghép hoặc bản bê tông cốt thép đổ tại chỗ (gờ chắn bánh xe đổ liền khối với bản); mố nhẹ, trụ, móng tự nhiên hoặc gia cố nền bằng cọc tre hoặc cừ tràm; bản quá độ hai đầu cống, mô hình toàn cống và biểu đồ nội lực theo màu; có gợi ý phương án đạt khi số liệu ban đầu chưa đạt. Tính theo TCVN 11823:2017, TCVN 10380:2014 và TCCS 41:2022/TCĐBVN (Phụ lục E). | Kết cấu cầu: thuyết minh tính toán gộp chung cho nhiều cầu trong một bảng tính (mỗi phương án là một cầu); cọc khoan nhồi có thêm lựa chọn chỉ xét ma sát hông tại lớp đá; trụ có độ mảnh lớn được phân tích thêm hiệu ứng bậc hai P-Δ; số liệu địa chất giả định có ghi chú riêng để nhắc thay bằng số liệu khảo sát thực tế; dầm bản rỗng có thêm lựa chọn bản mặt cầu dạng hẫng. | Trình bày: tiêu đề trang in bỏ dòng địa điểm khi tên dự án phải viết thành 2 dòng; bỏ bảng khung chữ ký ở cuối bảng tính; hình vẽ ghi đúng cao độ MAX/MIN; sửa lỗi khung cây cấu kiện và bảng thông số bên phải bị thanh bản quyền che mất khi mở phần mềm.

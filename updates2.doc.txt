@@ -10,10 +10,10 @@ cong: bản 1.17 (2026-12-20), 114.6 MB
   tải từ: https://drive.google.com/file/d/1nOiMfg2YsiQ8UJDbwH2POLaZmOTzfLZC/view
   ghi chú: Lưu số liệu: lần đầu chọn chỗ lưu như trước; các lần sau hộp lưu mở sẵn ở thư mục vừa lưu, tên tệp gợi ý đúng tệp đang làm - bấm Lưu rồi đồng ý ghi đè tệp cũ là xong. Đã mở một tệp bằng Mở số liệu thì Lưu số liệu gợi ý chính tệp đó, trong thư mục của tệp đó. | Xuất Excel, Xuất PDF, Lưu bản vẽ: hộp lưu mở sẵn ở thư mục chứa tệp số liệu đang làm, để bảng tính, bản vẽ nằm cùng thư mục công trình. | Đổi loại bảng tính (cống hộp, cống tròn) hoặc bấm Số liệu mặc định thì Lưu số liệu gợi ý tên mới theo ngày, hộp lưu mở ở thư mục lưu lần trước. | Cách tính, kết quả không đổi: mở lại công trình đã lập ra đúng số như bản trước.
 
-tl: bản 1.3.11 (2026-12-20), 110.8 MB
-  SHA-256: cc22410665ef3266b60f44c52ad9b5ed39918430f1a0f76f9d5b2bab8a2d96d3
-  tải từ: https://drive.google.com/file/d/1vGhNGR72zAls3MnyX_a6rC8Mtplupopf/view
-  ghi chú: Thêm ô chọn khi chưa có số liệu khảo sát địa chất: bảng tính in ghi chú chỉ tiêu đất, đá nền giả thiết. | Tường có sườn tính theo mô hình phần tử tấm 3D: in đủ mục lún, chuyển vị (kết luận chung có thể khác bản trước). | Ghi rõ cự ly lớn nhất cốt thép co ngót, nhiệt độ theo TCVN 11823-5, Điều 10.8. Không đổi cách tính. | Chữ trên mọi hình (bảng tính, bản vẽ, tờ 3D) tự đặt vào chỗ trống, không còn bị nét vẽ cắt qua.
+tl: bản 1.3.12 (2026-12-20), 110.8 MB
+  SHA-256: 939d53b362f50474a60e3ab294ad82160997d555d7173a48ba20f34ecbd96f4a
+  tải từ: https://drive.google.com/file/d/1tGMpJPx_r2SiLeeoHwI-fu-cU2HU5siH/view
+  ghi chú: Bảng tính thêm phần lăng thể trượt thử (TCVN 11823-3, Điều 10.5.3) khi mái đắp gãy khúc hoặc đất đắp có lực dính: công thức thay số, hình mặt trượt, biểu đồ lực đẩy theo góc. | Mái đắp dốc hơn góc ma sát trong: góc ma sát trên mặt phẳng qua mép gót lấy bằng φ'f (trước lấy bằng góc dốc mặt đất nên thành phần ngang của lực đẩy nhỏ hơn thực tế). | Chữ trên hình không còn nền trắng che nét vẽ; in PDF thì hình và chú thích luôn cùng trang. | Ngoài công trình có mái đắp dốc hơn φ'f, số liệu và kết quả kiểm toán không đổi.
 
 nendatyeu: bản 1.4.1 (2026-12-16), 111.7 MB
   SHA-256: f343340b317c3d0268537ca8ca5cf13999773a3dc419f9977caad1f8a13241af

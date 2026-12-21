@@ -1,9 +1,9 @@
 File thông tin cập nhật (đã ký, khoá mới - cho các bản build từ 14/12/2026) - tạo ngày 2026-12-22
 
-tlt: bản 1.9.1 (2026-12-16), 114.5 MB
-  SHA-256: c007f4d3bcacb47f06aad4c0871e6c193b4b074ef5421e8c9cca8336e9ae3a63
-  tải từ: https://drive.google.com/file/d/1necfyGUG-HK4qm-pIdWlxkIXJL1HaIwR/view
-  ghi chú: Lời báo khi không lưu được file (ví dụ xuất đè file Excel, PDF đang mở trong chương trình khác, ổ đĩa đầy, đã rút ổ USB) và khi không tạo được file PDF: phần mềm báo bằng tiếng Việt và nêu cách xử lý (đóng file đó rồi xuất lại, hoặc lưu với tên khác, vào thư mục khác). | Không đổi cách tính: mọi công trình đã lập mở lại kết quả không đổi.
+tlt: bản 1.10 (2026-12-22), 114.5 MB
+  SHA-256: 9670a7e92ff3e5eccc06c148f545e9433329abca91c9f880b24eebaab2c23d56
+  tải từ: https://drive.google.com/file/d/14uneGdJ-BJT_ogWp79ZHIYAl0qiw-BTR/view
+  ghi chú: Thêm lựa chọn đệm cát kết hợp cọc tre: ứng suất từ đáy móng truyền xuống đầu cọc tre qua lớp đệm theo góc θ, kiểm tra phạm vi đóng cọc và sức kháng đỡ nền nhiều lớp (mặc định Bỏ qua, tính như bản trước). | Thân tường bê tông không cốt thép: khi độ lệch tâm ηe0 lớn hơn 0,9y, cường độ thân tường tính có kể bê tông vùng kéo theo TCVN 5574:2018, Điều 5.2.2.3. | Đặt lại chữ trên các hình vẽ (màn hình, PDF, Excel) vào chỗ trống: viền nền trắng của chữ không che nét kết cấu, mặt trượt, đường cong, mũi tên; phần mềm nhắc kiểm tra lại khi trọng lượng riêng đất đắp nhập bất thường; khung Mặt cắt định hình hiện đúng mặt cắt đã nạp. | Công trình đã lập mở lại kết quả không đổi, trừ thân tường bê tông có ηe0 lớn hơn 0,9y: kết luận cường độ thân tường có thể đổi, hãy kiểm tra lại trước khi dùng.
 
 cong: bản 1.20 (2026-12-22), 114.7 MB
   SHA-256: 23615057ff3dd7a8d8300a5e58328bf279245c2fd93fa88978ff02434627995f

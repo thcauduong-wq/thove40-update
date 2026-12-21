@@ -1,14 +1,14 @@
-File thông tin cập nhật (đã ký, khoá mới - cho các bản build từ 14/12/2026) - tạo ngày 2026-12-20
+File thông tin cập nhật (đã ký, khoá mới - cho các bản build từ 14/12/2026) - tạo ngày 2026-12-21
 
 tlt: bản 1.9.1 (2026-12-16), 114.5 MB
   SHA-256: c007f4d3bcacb47f06aad4c0871e6c193b4b074ef5421e8c9cca8336e9ae3a63
   tải từ: https://drive.google.com/file/d/1necfyGUG-HK4qm-pIdWlxkIXJL1HaIwR/view
   ghi chú: Lời báo khi không lưu được file (ví dụ xuất đè file Excel, PDF đang mở trong chương trình khác, ổ đĩa đầy, đã rút ổ USB) và khi không tạo được file PDF: phần mềm báo bằng tiếng Việt và nêu cách xử lý (đóng file đó rồi xuất lại, hoặc lưu với tên khác, vào thư mục khác). | Không đổi cách tính: mọi công trình đã lập mở lại kết quả không đổi.
 
-cong: bản 1.17 (2026-12-20), 114.6 MB
-  SHA-256: 1b92d3b15c0a88e91866ab35e604506ce1a50faa089ee7272eea6e60e71de9d7
-  tải từ: https://drive.google.com/file/d/1nOiMfg2YsiQ8UJDbwH2POLaZmOTzfLZC/view
-  ghi chú: Lưu số liệu: lần đầu chọn chỗ lưu như trước; các lần sau hộp lưu mở sẵn ở thư mục vừa lưu, tên tệp gợi ý đúng tệp đang làm - bấm Lưu rồi đồng ý ghi đè tệp cũ là xong. Đã mở một tệp bằng Mở số liệu thì Lưu số liệu gợi ý chính tệp đó, trong thư mục của tệp đó. | Xuất Excel, Xuất PDF, Lưu bản vẽ: hộp lưu mở sẵn ở thư mục chứa tệp số liệu đang làm, để bảng tính, bản vẽ nằm cùng thư mục công trình. | Đổi loại bảng tính (cống hộp, cống tròn) hoặc bấm Số liệu mặc định thì Lưu số liệu gợi ý tên mới theo ngày, hộp lưu mở ở thư mục lưu lần trước. | Cách tính, kết quả không đổi: mở lại công trình đã lập ra đúng số như bản trước.
+cong: bản 1.18 (2026-12-21), 114.6 MB
+  SHA-256: e63667fae17d41133af1340775e8e3123100dd9a9525f43e14ab665db4082051
+  tải từ: https://drive.google.com/file/d/10JI0PQZMU951o5nvsHS4ym7SGOh2usZR/view
+  ghi chú: Độ lún nhóm cọc (cống hộp móng cọc, mục 8.7): áp lực tại móng tương đương lấy bằng tải trọng thường xuyên tại đỉnh nhóm cọc chia diện tích móng tương đương, không kể trọng lượng cọc và đất giữa các cọc (TCVN 11823-10, Điều 7.2.3.2). Trước đây cộng cả trọng lượng cọc nên cọc càng dài thì độ lún càng lớn; nay cọc dài hơn thì độ lún giảm. | Tab 3 có thêm ô Hố khoan lấy số liệu địa chất (cống hộp, cống tròn, cả phần móng cọc): có tên thì bảng tính in dòng này, để trống thì không in. | Bảng lớp đất móng cọc: ô α chỉ nhập được khi chọn phương pháp α và lớp là đất dính. | Phần móng cọc ghi số hiệu điều khoản theo TCVN 11823-10 (Điều 7.3.8.6.2, 7.3.8.6.4, 7.3.8.6.5, 7.3.8.6.7); cách tính không đổi. | Mở lại công trình đã lập: kết quả không đổi, trừ cống hộp móng cọc: độ lún nhóm cọc mục 8.7 và độ lún phương án móng cọc trong bảng so sánh giải pháp nền nhỏ hơn trước.
 
 tl: bản 1.3.12 (2026-12-20), 110.8 MB
   SHA-256: 939d53b362f50474a60e3ab294ad82160997d555d7173a48ba20f34ecbd96f4a

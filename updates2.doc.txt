@@ -1,9 +1,9 @@
 File thông tin cập nhật (đã ký, khoá mới - cho các bản build từ 14/12/2026) - tạo ngày 2026-12-23
 
-tlt: bản 1.10 (2026-12-22), 114.5 MB
-  SHA-256: 9670a7e92ff3e5eccc06c148f545e9433329abca91c9f880b24eebaab2c23d56
-  tải từ: https://drive.google.com/file/d/14uneGdJ-BJT_ogWp79ZHIYAl0qiw-BTR/view
-  ghi chú: Thêm lựa chọn đệm cát kết hợp cọc tre: ứng suất từ đáy móng truyền xuống đầu cọc tre qua lớp đệm theo góc θ, kiểm tra phạm vi đóng cọc và sức kháng đỡ nền nhiều lớp (mặc định Bỏ qua, tính như bản trước). | Thân tường bê tông không cốt thép: khi độ lệch tâm ηe0 lớn hơn 0,9y, cường độ thân tường tính có kể bê tông vùng kéo theo TCVN 5574:2018, Điều 5.2.2.3. | Đặt lại chữ trên các hình vẽ (màn hình, PDF, Excel) vào chỗ trống: viền nền trắng của chữ không che nét kết cấu, mặt trượt, đường cong, mũi tên; phần mềm nhắc kiểm tra lại khi trọng lượng riêng đất đắp nhập bất thường; khung Mặt cắt định hình hiện đúng mặt cắt đã nạp. | Công trình đã lập mở lại kết quả không đổi, trừ thân tường bê tông có ηe0 lớn hơn 0,9y: kết luận cường độ thân tường có thể đổi, hãy kiểm tra lại trước khi dùng.
+tlt: bản 1.10.2 (2026-12-23), 114.5 MB
+  SHA-256: f32f913558cee9cbaaf7e1dad891b70abfbc9772592f15e52954380e9d7fed34
+  tải từ: https://drive.google.com/file/d/1t-dQ0PLiAGzulXAXp7u08WeAy0MFG8sl/view
+  ghi chú: Chữ trên hình vẽ đặt sát đúng vật của nó: tên vật liệu, lớp đất nằm trong vùng của nó (hết chỗ mới đặt ra ngoài, có đường dẫn chỉ vào vùng); chữ «mặt tính áp lực» sát nét mặt tính áp lực; chữ góc sát cung; chữ tên điểm sát chấm; chữ chiều cao bậc trong hàng của bậc; đường dẫn nếu có thì chạm đúng vật, không còn đường dẫn không chỉ vào đâu. | Chữ kích thước ghi trong khoảng hai vạch khi đủ chỗ; kích thước ngắn (hc, a1, a2, b0…) ghi ra ngoài đầu đường kích thước, đường kích thước kéo dài tới hết chữ; kích thước mũ tường ghi kèm giá trị «hc = …». | Chữ nằm trên vùng tô gạch (đất nền, đá hộc xây, gạch xây, lớp đệm cát) có ô nền trắng để đọc rõ; ô nền không che nét kết cấu, mặt trượt, đường cong, mũi tên, đường kích thước. | Chữ trên hình ở màn hình nay cùng cỡ, cùng màu như trong file PDF, Excel xuất ra. | Không đổi số liệu, kết quả tính: công trình đã lập mở lại cho kết quả không đổi.
 
 cong: bản 1.22 (2026-12-23), 114.7 MB
   SHA-256: 7fe472641efee93e53c9d23224d1d955b7bed746da53efd82ddc8a1921aeae76
